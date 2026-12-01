@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Scroll</string>
+    <string name="accessibility_service_label">Auto Scroll</string>
+    <string name="accessibility_service_description">Layanan ini menggeser layar ke atas secara otomatis saat wajah terdeteksi kamera depan. Dipakai untuk scroll otomatis di semua aplikasi.</string>
+
+    <string name="title">Auto Scroll</string>
+    <string name="subtitle">Scroll otomatis saat wajahmu terlihat kamera depan. Berhenti sendiri saat wajah tidak terlihat.</string>
+
+    <string name="step_accessibility_title">1. Aktifkan layanan Aksesibilitas</string>
+    <string name="step_accessibility_text">Layanan ini yang menggeser layar di semua aplikasi (TikTok, Instagram, browser, dan lainnya).</string>
+    <string name="btn_open_accessibility">Buka Pengaturan Aksesibilitas</string>
+
+    <string name="step_overlay_title">2. Izinkan tombol melayang</string>
+    <string name="step_overlay_text">Tombol melayang dipakai untuk mulai dan menjeda scroll dari aplikasi mana pun.</string>
+    <string name="btn_open_overlay">Buka Izin Overlay</string>
+
+    <string name="step_camera_title">3. Izinkan kamera depan</string>
+    <string name="step_camera_text">Kamera depan dipakai untuk mendeteksi wajah. Gambar kamera hanya diproses di HP ini, tidak dikirim ke mana pun.</string>
+    <string name="btn_open_camera">Izinkan Kamera</string>
+
+    <string name="status_active">Aktif</string>
+    <string name="status_inactive">Belum aktif</string>
+    <string name="status_allowed">Diizinkan</string>
+    <string name="status_not_allowed">Belum diizinkan</string>
+
+    <string name="settings_title">Pengaturan scroll</string>
+    <string name="interval_label">Jeda antar scroll: %1$d detik</string>
+    <string name="distance_label">Jarak tiap scroll: %1$d px</string>
+
+    <string name="btn_start">Mulai Auto Scroll</string>
+    <string name="btn_stop">Berhenti</string>
+
+    <string name="note_restricted">Catatan Android 13+: kalau layanan tidak bisa diaktifkan, buka Info Aplikasi → ikon titik tiga → “Izinkan setelan yang dibatasi”, lalu aktifkan lagi layanannya.</string>
+    <string name="note_camera">Selama Auto Scroll jalan, kamera depan aktif dan ada notifikasi yang tampil. Matikan lewat tombol Berhenti di aplikasi ini atau di notifikasi.</string>
+
+    <string name="toast_enable_accessibility">Aktifkan “Auto Scroll” di daftar layanan Aksesibilitas.</string>
+    <string name="toast_camera_needed">Izin kamera dibutuhkan untuk deteksi wajah.</string>
+    <string name="toast_started">Auto Scroll dimulai — tombol melayang muncul di layar.</string>
+
+    <string name="overlay_pause">Jeda</string>
+    <string name="overlay_resume">Lanjut</string>
+    <string name="overlay_stop">Berhenti</string>
+    <string name="overlay_face_found">Wajah terdeteksi — scroll jalan</string>
+    <string name="overlay_face_missing">Mencari wajah…</string>
+    <string name="overlay_paused">Dijeda — ketuk Lanjut untuk scroll lagi</string>
+
+    <string name="notif_title">Auto Scroll aktif</string>
+    <string name="notif_text">Kamera depan memantau wajah — ketuk tombol melayang untuk jeda.</string>
+    <string name="notif_stop">Berhenti</string>
+</resources>
